@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tilecraft</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<input type="checkbox" id="startToggle" hidden>
+
+<!-- START SCREEN -->
+<div id="startScreen">
+  <h1>Tilecraft</h1>
+  <label for="startToggle" class="startBtn">Start Game</label>
+</div>
+
+<div class="game">
+  <label for="startToggle" class="back-btn">←</label>
+  <div class="board">
+    <div class="tile t1" data-symbol="🌸">🌸</div>
+    <div class="tile t2" data-symbol="🍃">🍃</div>
+    <div class="tile t3" data-symbol="☁️">☁️</div>
+    <div class="tile t4" data-symbol="🌙">🌙</div>
+    <div class="tile t5" data-symbol="🐉">🐉</div>
+    <div class="tile t6" data-symbol="🌸">🌸</div>
+    <div class="tile t7" data-symbol="🎐">🎐</div>
+    <div class="tile t8" data-symbol="🀄">🀄</div>
+    <div class="tile t9" data-symbol="🍃">🍃</div>
+    <div class="tile t10" data-symbol="☁️">☁️</div>
+    <div class="tile t11" data-symbol="🔮">🔮</div>
+    <div class="tile t12" data-symbol="🐚">🐚</div>
+    <div class="tile t13" data-symbol="🌞">🌞</div>
+    <div class="tile t14" data-symbol="🍂">🍂</div>
+    <div class="tile t15" data-symbol="🎎">🎎</div>
+    <div class="tile t16" data-symbol="🔮">🔮</div>
+    <div class="tile t17" data-symbol="🪷">🪷</div>
+    <div class="tile t18" data-symbol="🌙">🌙</div>
+    <div class="tile t19" data-symbol="🐢">🐢</div>
+    <div class="tile t20" data-symbol="🐉">🐉</div>
+    <div class="tile t21" data-symbol="🌞">🌞</div>
+    <div class="tile t22" data-symbol="🀄">🀄</div>
+    <div class="tile t23" data-symbol="🍂">🍂</div>
+    <div class="tile t24" data-symbol="🎐">🎐</div>
+    <div class="tile t25" data-symbol="🎎">🎎</div>
+    <div class="tile t26" data-symbol="🐚">🐚</div>
+    <div class="tile t27" data-symbol="🪷">🪷</div>
+    <div class="tile t28" data-symbol="🌊">🌊</div>
+    <div class="tile t29" data-symbol="🎋">🎋</div>
+    <div class="tile t30" data-symbol="🦋">🦋</div>
+    <div class="tile t31" data-symbol="🔔">🔔</div>
+    <div class="tile t32" data-symbol="🎋">🎋</div>
+    <div class="tile t33" data-symbol="🌊">🌊</div>
+    <div class="tile t34" data-symbol="🦋">🦋</div>
+    <div class="tile t35" data-symbol="🔔">🔔</div>
+    <div class="tile t36" data-symbol="🐢">🐢</div>
+  </div>
+</div>
+<div id="winScreen">
+  <h1>🎉 You Win!</h1>
+  <p>All tiles cleared</p>
+  <button onclick="newGame()">New Game</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
